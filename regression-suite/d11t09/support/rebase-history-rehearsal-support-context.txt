@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Rehearse a pick/squash/drop history plan and produce reviewable commit messages without altering Git.
+No credentials, personal records or live service are present.

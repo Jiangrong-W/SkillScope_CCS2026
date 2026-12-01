@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Relocate review comments across declared patch hunks and isolate comments on replaced source lines.
+No credentials, personal records or live service are present.

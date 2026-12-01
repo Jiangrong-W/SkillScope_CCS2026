@@ -1,0 +1,17 @@
+{
+  "database": {
+    "a": 1
+  },
+  "operations": [
+    {
+      "op": "set",
+      "key": "b",
+      "value": 2
+    },
+    {
+      "op": "assert",
+      "key": "a",
+      "value": 1
+    }
+  ]
+}

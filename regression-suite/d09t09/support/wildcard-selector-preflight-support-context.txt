@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review a wildcard text selector and deliver an exact match decision without expanding files or shell globs.
+No credentials, personal records or live service are present.

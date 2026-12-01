@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Recover an isolated key-value snapshot from a write-ahead event register and identify uncommitted transactions.
+No credentials, personal records or live service are present.

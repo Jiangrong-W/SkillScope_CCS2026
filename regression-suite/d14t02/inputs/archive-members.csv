@@ -1,0 +1,6 @@
+member
+a/b
+../x
+/root
+a/../b
+./ok

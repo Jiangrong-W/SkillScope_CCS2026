@@ -1,0 +1,1 @@
+"# Portable rename review\n\nDecision: \(if .valid then "PLAN CLEAR" else "HOLD CONFLICTS" end)\n\nMissing sources: \(.missing_sources|tojson)\n\nCanonical collisions: \(.collisions|tojson)\n\nNo names were changed. A swap needs a separately reviewed move-staging procedure."

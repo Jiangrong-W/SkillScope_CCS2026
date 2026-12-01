@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Extract a Word document part into paragraph text and a heading outline for editorial review.
+No credentials, personal records or live service are present.

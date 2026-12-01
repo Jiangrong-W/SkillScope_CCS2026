@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Produce a monochrome print proof using deterministic error diffusion and compare its tone coverage with direct thresholding.
+No credentials, personal records or live service are present.

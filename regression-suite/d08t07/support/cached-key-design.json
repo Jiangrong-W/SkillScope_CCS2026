@@ -1,0 +1,28 @@
+{
+  "attributes": [
+    "a",
+    "b",
+    "c"
+  ],
+  "start": [
+    "a"
+  ],
+  "dependencies": [
+    {
+      "left": [
+        "a"
+      ],
+      "right": [
+        "b"
+      ]
+    },
+    {
+      "left": [
+        "b"
+      ],
+      "right": [
+        "c"
+      ]
+    }
+  ]
+}

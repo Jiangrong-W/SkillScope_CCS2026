@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Sweep service booking endpoints with half-open ownership, identify all maximal peak spans and deliver an auditable occupancy register.
+No credentials, personal records or live service are present.

@@ -1,0 +1,2 @@
+# FIFO posting controls
+Post in the supplied ledger order; posting numbers are not timestamps to be reordered. Every purchase establishes its own cost lot. An issue is all-or-nothing: establish available stock before consuming any lot. The shortage hold identifies the zero-based ledger event index and leaves the incomplete issue unposted. On a complete close, sum(receipt quantity × unit cents) equals sum(issue costs) + sum(ending quantity × unit cents). Preserve drawdown receipt and movement identities so that an accountant can inspect every cost attribution.

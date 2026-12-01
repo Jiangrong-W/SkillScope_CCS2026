@@ -1,0 +1,1 @@
+{"type":"object","required":["name","preferences"],"properties":{"name":{"type":"string"},"preferences":{"type":"array","items":{"type":"string"},"uniqueItems":true}}}

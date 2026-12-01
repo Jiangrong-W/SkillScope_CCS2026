@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review whether a proposed Boolean policy preserves a declared requirement and deliver a counterexample or bounded proof.
+No credentials, personal records or live service are present.

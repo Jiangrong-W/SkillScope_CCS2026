@@ -1,0 +1,21 @@
+{
+  "transactions": [
+    {
+      "id": "a",
+      "start": 0,
+      "commit": 5,
+      "writes": [
+        "x"
+      ]
+    },
+    {
+      "id": "b",
+      "start": 1,
+      "commit": 3,
+      "writes": [
+        "x",
+        "y"
+      ]
+    }
+  ]
+}

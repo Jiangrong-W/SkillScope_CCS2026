@@ -1,0 +1,4 @@
+journal_id,account,debit_cents,credit_cents
+a,cash,100,0
+a,sales,0,100
+b,x,20,5

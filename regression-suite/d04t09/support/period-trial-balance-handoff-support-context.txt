@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Roll declared opening balances through period movements, preserve chart account inventory and deliver a debit/credit closing trial balance with explicit arithmetic and imbalance controls.
+No credentials, personal records or live service are present.

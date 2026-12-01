@@ -1,0 +1,1 @@
+"# Raw RSA component review\n\nDigest match: \(.valid)\n\nRecovered integer: \(.recovered_digest)\n\nThis is a modular-arithmetic consistency receipt. No padding, digest algorithm, publisher identity or signature trust chain was verified."

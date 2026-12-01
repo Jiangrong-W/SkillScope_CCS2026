@@ -1,0 +1,13 @@
+{
+  "rules": [
+    {
+      "cidr": "10.0.0.0/8",
+      "action": "allow"
+    }
+  ],
+  "addresses": [
+    "10.1.2.3",
+    "11.0.0.1"
+  ],
+  "default": "deny"
+}

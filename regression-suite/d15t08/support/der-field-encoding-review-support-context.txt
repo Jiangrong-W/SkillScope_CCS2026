@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Parse a delivered DER subset and produce a typed field tree and offset-specific canonical-encoding review.
+No credentials, personal records or live service are present.

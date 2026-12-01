@@ -1,0 +1,9 @@
+{
+  "exports": {
+    ".": {
+      "import": "./esm.js",
+      "default": "./main.js"
+    },
+    "./x/*": "./lib/*.js"
+  }
+}

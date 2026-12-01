@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Build a frequency-weighted offline lookup tree with per-key probe paths and a reproducible comparison-cost handover.
+No credentials, personal records or live service are present.

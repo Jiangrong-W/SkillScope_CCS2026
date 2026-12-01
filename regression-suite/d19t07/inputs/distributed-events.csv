@@ -1,0 +1,4 @@
+process,type,message
+A,local,
+A,send,m
+B,receive,m

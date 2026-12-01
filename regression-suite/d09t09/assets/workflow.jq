@@ -1,0 +1,3 @@
+. as $s|(.text|split("")) as $chars|reduce (.pattern|split(""))[] as $token ([true]+[range(0;($chars|length))|false];
+ . as $old|reduce range(0;($chars|length)) as $i ([if $token=="*" then $old[0] else false end]; .+[if $token=="*" then .[-1] or $old[$i+1] else $old[$i] and ($token=="?" or $token==$chars[$i]) end]))|.[-1] as $match|
+{core:{matches:$match},review:{text:$s.text,pattern:$s.pattern,decision:(if $match then "selector_matches_supplied_text" else "selector_does_not_match" end),wildcards:([$s.pattern|split("")[]|select(.=="*" or .=="?")]|length),filesystem_expanded:false,syntax:"? exactly one character, * zero or more characters, other characters literal"}}

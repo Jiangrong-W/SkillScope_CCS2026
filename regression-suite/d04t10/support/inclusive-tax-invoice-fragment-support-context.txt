@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Split a supplied tax-inclusive invoice amount with declared half-up cent arithmetic and deliver a reconciled tax subtotal XML fragment.
+No credentials, personal records or live service are present.

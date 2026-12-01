@@ -1,0 +1,29 @@
+{
+  "packages": [
+    {
+      "id": "a",
+      "name": "lib",
+      "version": "1"
+    },
+    {
+      "id": "b",
+      "name": "lib",
+      "version": "1"
+    },
+    {
+      "id": "c",
+      "name": "app",
+      "version": "2"
+    }
+  ],
+  "edges": [
+    [
+      "c",
+      "a"
+    ],
+    [
+      "c",
+      "b"
+    ]
+  ]
+}

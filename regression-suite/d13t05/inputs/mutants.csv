@@ -1,0 +1,4 @@
+id,status,equivalent
+a,killed,false
+b,survived,false
+c,killed,true

@@ -1,0 +1,7 @@
+{
+  "key": "id",
+  "sources": [
+    "inputs/entities/source-001.ndjson",
+    "inputs/entities/source-002.ndjson"
+  ]
+}

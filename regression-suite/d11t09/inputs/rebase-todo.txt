@@ -1,0 +1,3 @@
+pick a
+squash b
+drop c

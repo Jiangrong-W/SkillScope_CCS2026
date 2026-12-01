@@ -1,0 +1,4 @@
+target	prerequisite
+app	lib
+app	util
+lib	src

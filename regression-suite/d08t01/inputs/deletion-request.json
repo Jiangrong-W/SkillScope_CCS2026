@@ -1,0 +1,10 @@
+{
+  "parent_key": "id",
+  "child_key": "parent",
+  "delete_keys": [
+    1,
+    99
+  ],
+  "policy": "cascade",
+  "database": "inputs/customer-register.sqlite"
+}

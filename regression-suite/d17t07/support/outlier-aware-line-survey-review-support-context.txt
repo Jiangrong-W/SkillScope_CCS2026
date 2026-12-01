@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Fit a deterministic maximum-consensus line to planar observations and provide a residual and inlier review ledger.
+No credentials, personal records or live service are present.

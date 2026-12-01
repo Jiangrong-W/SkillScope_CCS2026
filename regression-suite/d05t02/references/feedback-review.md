@@ -1,0 +1,2 @@
+# Interpreting feedback groups
+A multi-node strongly connected component contains mutual reachability. Coordinate review within such a group; this workflow does not solve minimum feedback-edge removal. A singleton with a self-loop is a feedback group; an isolated singleton is not. Collapse each component to one diagram node and keep each distinct edge between components. This condensation is a DAG by construction. Duplicate source relations are an input-quality note, not additional graph connectivity. Keep endpoint identities exactly as supplied.

@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review an incrementally received UTF-8 capture, separating valid text, pending bytes and the first absolute decoding error.
+No credentials, personal records or live service are present.

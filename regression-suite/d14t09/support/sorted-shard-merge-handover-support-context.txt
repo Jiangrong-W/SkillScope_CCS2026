@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Merge supplied sorted numeric shard files into one ordered stream with a row-level provenance ledger.
+No credentials, personal records or live service are present.

@@ -1,0 +1,12 @@
+{
+  "documents": [
+    {
+      "id": "a",
+      "path": "inputs/documents/0.txt"
+    },
+    {
+      "id": "b",
+      "path": "inputs/documents/1.txt"
+    }
+  ]
+}

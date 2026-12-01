@@ -1,0 +1,2 @@
+# Trial close control
+Closing signed balance = opening signed balance + period debits − period credits. Present positive closing values as debit and negative ones as credit. The rollforward equation can hold even when the books are unbalanced; keep that distinction in the handoff. This is a period/account close, not a per-journal release check. Opening and chart inputs are declared data, never reconstructed from private account history.

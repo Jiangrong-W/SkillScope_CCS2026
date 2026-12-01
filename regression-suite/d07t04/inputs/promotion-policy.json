@@ -1,0 +1,9 @@
+{
+  "forbidden": [
+    "A"
+  ],
+  "required": [
+    "B",
+    "D"
+  ]
+}

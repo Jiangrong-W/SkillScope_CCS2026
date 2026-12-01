@@ -1,0 +1,1 @@
+WITH RECURSIVE impact(name) AS (SELECT name FROM changed UNION SELECT d.target FROM dependency d JOIN impact i ON d.prerequisite=i.name) SELECT json_group_array(name) FROM (SELECT name FROM impact ORDER BY name);

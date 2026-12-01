@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Stage a symbol relocation plan against a supplied byte image and deliver an overflow and bounds audit before any artifact use.
+No credentials, personal records or live service are present.

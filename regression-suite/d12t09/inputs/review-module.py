@@ -1,0 +1,1 @@
+text=f"{value!r:>10}"

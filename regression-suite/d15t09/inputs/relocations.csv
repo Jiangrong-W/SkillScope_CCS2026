@@ -1,0 +1,2 @@
+offset,width,symbol,addend,pc_relative,endian
+0,2,S,0,false,little

@@ -1,0 +1,9 @@
+{
+  "targets": {
+    "a": {
+      "source_path": "inputs/sources/0.txt",
+      "flags": [],
+      "deps": []
+    }
+  }
+}

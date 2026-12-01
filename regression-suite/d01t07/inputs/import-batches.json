@@ -1,0 +1,10 @@
+{
+  "batches": [
+    {
+      "path": "inputs/batches/batch-001.ndjson"
+    },
+    {
+      "path": "inputs/batches/batch-002.ndjson"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review whether two small topology inventories differ only by node renaming and deliver a verified migration map.
+No credentials, personal records or live service are present.

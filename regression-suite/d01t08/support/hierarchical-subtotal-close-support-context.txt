@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Produce ordered hierarchy subtotals from contribution records and reconcile each grouping level to the grand total without counting subtotal rows twice.
+No credentials, personal records or live service are present.

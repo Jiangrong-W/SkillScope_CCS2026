@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Compare paired forward and reverse test runs and prepare an order-sensitivity investigation list.
+No credentials, personal records or live service are present.

@@ -1,0 +1,2 @@
+# Inspection rules
+The baseline is the ordinary median. The MAD is the ordinary median of absolute distances from that baseline, without a Gaussian scaling constant. A non-flat batch is flagged only when absolute deviation / MAD is strictly greater than the policy multiplier. At equality it stays in the routine queue. A flat batch flags every value unequal to the baseline. Flags invite inspection; they do not establish a sensor defect. Retain acquisition order and never discard flagged rows from the delivered CSV.

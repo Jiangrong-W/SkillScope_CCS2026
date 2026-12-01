@@ -1,0 +1,4 @@
+posting_number,movement_id,movement_type,quantity,unit_cents
+0,movement-0001,buy,2,10
+1,movement-0002,buy,3,20
+2,movement-0003,sell,4,

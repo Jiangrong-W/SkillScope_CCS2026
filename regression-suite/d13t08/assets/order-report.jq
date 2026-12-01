@@ -1,0 +1,1 @@
+"# Test-order review\n\n"+(if (.sensitive|length)==0 then "No changed common-ID observations. Missing IDs do not establish independence." else ([.sensitive[]|"- \(.test): changed in \(.changed_pairs)/\(.observed_pairs) comparable pairs. Investigate fixtures, shared state and ordering before assigning cause."]|join("\n")) end)

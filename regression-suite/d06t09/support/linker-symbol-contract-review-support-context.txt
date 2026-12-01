@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review object symbol contracts and produce a link readiness report with provider evidence.
+No credentials, personal records or live service are present.

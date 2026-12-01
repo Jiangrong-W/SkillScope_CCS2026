@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Normalize an offline software inventory into a CycloneDX-shaped component/dependency delivery and provenance map.
+No credentials, personal records or live service are present.

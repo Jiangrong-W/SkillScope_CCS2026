@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Preflight a parameterized SQL query and deliver a missing/unused binding contract without executing SQL.
+No credentials, personal records or live service are present.

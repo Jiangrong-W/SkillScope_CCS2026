@@ -48,6 +48,10 @@ python3 -m skillscope.cli analyze examples/repo-assistant --artifacts-root ./art
 
 Open `artifacts/repo-assistant/analyze/candidates.json` to inspect candidate actions and `ueg.json` in the same directory to trace their source. To analyze your own skill, pass the directory containing its `SKILL.md`. The CLI also provides `validate` for task-based judgments and `repair` for control-flow constraints.
 
+## Skill Scope Regression Suite
+
+[Browse all 200 skills](regression-suite/).
+
 ## Citation
 
 ```bibtex

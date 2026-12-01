@@ -1,0 +1,1 @@
+"graph cabling {\n"+(.nodes|map("  "+(.|tostring|tojson)+";\n")|join(""))+(.core.edges|map("  "+(.[0]|tostring|tojson)+" -- "+(.[1]|tostring|tojson)+" [label="+(.[2]|tostring|tojson)+"];\n")|join(""))+"}"

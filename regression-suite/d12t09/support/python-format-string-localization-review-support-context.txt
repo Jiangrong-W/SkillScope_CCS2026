@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Extract Python f-string expressions into a localization review register.
+No credentials, personal records or live service are present.

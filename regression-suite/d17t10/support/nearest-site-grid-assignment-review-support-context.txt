@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Assign a supplied planar sample grid to nearest sites and deliver an ownership map with sample-count evidence.
+No credentials, personal records or live service are present.

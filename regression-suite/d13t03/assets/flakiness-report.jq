@@ -1,0 +1,1 @@
+"# Flakiness review\n\n" + (if (.flaky|length)==0 then "No mixed pass/fail evidence. Skip-only and missing runs do not prove stability." else "Rerun candidates: \(.flaky|length). Preserve environment and test order while investigating.\n\n" + ([.flaky[]|"- \(.test): \(.passes) passes, \(.failures) failures, \(.switches) switches"]|join("\n")) end)

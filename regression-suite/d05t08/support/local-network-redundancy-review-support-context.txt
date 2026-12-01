@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review three-node local redundancy and identify links outside any triangle for engineering discussion.
+No credentials, personal records or live service are present.

@@ -1,0 +1,11 @@
+{
+  "sections": [
+    "A",
+    "Extra",
+    "B"
+  ],
+  "required": [
+    "A",
+    "B"
+  ]
+}

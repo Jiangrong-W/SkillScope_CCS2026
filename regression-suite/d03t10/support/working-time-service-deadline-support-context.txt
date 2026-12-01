@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Consume a service effort budget only within declared weekday opening windows, retain skipped periods and hand off the resulting local-clock deadline.
+No credentials, personal records or live service are present.

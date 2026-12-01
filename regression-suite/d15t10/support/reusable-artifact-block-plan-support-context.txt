@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Prepare a byte-accurate copy-and-literal delta plan between two UTF-8 artifacts and document reusable blocks.
+No credentials, personal records or live service are present.

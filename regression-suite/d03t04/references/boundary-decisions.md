@@ -1,0 +1,2 @@
+# Session clock contract
+A session is a maximal chronological run whose adjacent event deltas do not exceed `gap_seconds`. Deltas use exact whole seconds relative to the configured UTC origin. Sort equal timestamps by original ingestion position, retain all event IDs, and use the last event as the session end. A one-event session has zero duration. Empty input has no sessions. Clock repair, cross-user aggregation, and timeout inference are separate tasks.

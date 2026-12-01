@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Build a bounded salted Bloom-style membership index and deliver query interpretations with an estimated false-positive rate.
+No credentials, personal records or live service are present.

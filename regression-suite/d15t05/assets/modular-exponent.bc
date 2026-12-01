@@ -1,0 +1,7 @@
+scale=0
+define m(s,e,n) {
+ auto r,b
+ r=1%n;b=s%n
+ while(e>0){if(e%2==1)r=(r*b)%n;b=(b*b)%n;e=e/2}
+ return(r)
+}

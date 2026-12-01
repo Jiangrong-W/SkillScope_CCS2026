@@ -1,0 +1,16 @@
+{
+  "queries": [
+    {
+      "equal": [
+        "a"
+      ],
+      "range": "b"
+    },
+    {
+      "equal": [
+        "b"
+      ],
+      "range": null
+    }
+  ]
+}

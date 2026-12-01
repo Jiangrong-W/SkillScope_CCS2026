@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Resolve Python relative imports in a supplied package and prepare a packaging issue report.
+No credentials, personal records or live service are present.

@@ -1,0 +1,7 @@
+{
+  "commits": [
+    "feat(api): add endpoint",
+    "fix: avoid crash",
+    "docs: update text"
+  ]
+}

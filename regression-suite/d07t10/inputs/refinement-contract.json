@@ -1,0 +1,19 @@
+{
+  "variables": [
+    "a",
+    "b"
+  ],
+  "premise": {
+    "and": [
+      {
+        "var": "a"
+      },
+      {
+        "var": "b"
+      }
+    ]
+  },
+  "conclusion": {
+    "var": "a"
+  }
+}

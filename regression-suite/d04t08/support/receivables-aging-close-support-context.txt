@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Reconcile invoice-specific payments, separate paid and overpaid balances from positive receivables and deliver an as-of aging close with exception evidence.
+No credentials, personal records or live service are present.

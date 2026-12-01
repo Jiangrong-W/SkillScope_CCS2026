@@ -1,0 +1,1 @@
+"# Link-boundary review\n\n"+([.results[]|"- \(.path): \(.status); destination \(.resolved // "withheld")"]|join("\n"))+"\n\nCycles and escaping paths must be resolved before extraction. No real symlink was followed."

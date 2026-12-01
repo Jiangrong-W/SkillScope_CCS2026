@@ -1,0 +1,3 @@
+product_id,min_batches,max_batches,profit_per_batch
+P000,0,2,3
+P001,0,3,2

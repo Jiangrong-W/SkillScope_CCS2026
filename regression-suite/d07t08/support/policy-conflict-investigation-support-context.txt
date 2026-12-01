@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Find finite-domain allow/deny contradictions and create a rule-resolution queue.
+No credentials, personal records or live service are present.

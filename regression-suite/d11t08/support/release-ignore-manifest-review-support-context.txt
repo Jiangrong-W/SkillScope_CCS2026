@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review a package file manifest against bounded ignore rules and publish an inclusion proposal.
+No credentials, personal records or live service are present.

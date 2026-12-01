@@ -1,0 +1,15 @@
+[
+  {
+    "version": 1,
+    "capabilities": [
+      "a"
+    ]
+  },
+  {
+    "version": 2,
+    "capabilities": [
+      "a",
+      "b"
+    ]
+  }
+]

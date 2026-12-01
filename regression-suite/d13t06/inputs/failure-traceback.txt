@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/app/main.py", line 2, in main
+  File "/app/service.py", line 8, in run
+  File "/lib/helpers.py", line 9, in parse
+ValueError: bad

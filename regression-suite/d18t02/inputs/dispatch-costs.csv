@@ -1,0 +1,5 @@
+technician_id,bay_id,cost
+T000,B000,1
+T000,B001,9
+T001,B000,9
+T001,B001,2

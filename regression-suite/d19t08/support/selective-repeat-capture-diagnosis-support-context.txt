@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Diagnose selective-repeat sender behavior from an offline send/ack trace and distinguish window stalls, duplicate sends and unknown acknowledgements.
+No credentials, personal records or live service are present.

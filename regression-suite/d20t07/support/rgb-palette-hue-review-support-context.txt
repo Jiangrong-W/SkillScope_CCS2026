@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Convert a labeled 8-bit RGB palette into HSV and provide a hue-review table that explicitly marks achromatic entries.
+No credentials, personal records or live service are present.

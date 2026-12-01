@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Rank declared statements from pass/fail coverage evidence and produce a bounded fault-investigation queue.
+No credentials, personal records or live service are present.

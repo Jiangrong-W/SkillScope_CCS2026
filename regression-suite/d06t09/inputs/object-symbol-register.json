@@ -1,0 +1,19 @@
+{
+  "objects": [
+    {
+      "name": "a",
+      "exports": [
+        "f"
+      ],
+      "imports": []
+    },
+    {
+      "name": "b",
+      "exports": [],
+      "imports": [
+        "f",
+        "g"
+      ]
+    }
+  ]
+}

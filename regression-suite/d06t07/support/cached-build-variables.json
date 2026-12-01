@@ -1,0 +1,10 @@
+{
+  "variables": {
+    "A": "src",
+    "B": "${A}/x",
+    "C": "${B}.o"
+  },
+  "requested": [
+    "C"
+  ]
+}

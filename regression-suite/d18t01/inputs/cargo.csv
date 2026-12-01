@@ -1,0 +1,4 @@
+item_id,weight,value,required
+C0001,2,3,no
+C0002,3,4,no
+C0003,4,5,no

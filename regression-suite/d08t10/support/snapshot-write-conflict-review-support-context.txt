@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review transaction timing for snapshot-isolation write conflicts and prepare a retry queue.
+No credentials, personal records or live service are present.

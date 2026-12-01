@@ -1,0 +1,1 @@
+.[0] as $register|.[1] as $cycles|{affected:$register,affected_cycles:[$cycles[] as $c|select(any($register[];.name==$c))|$c],unknown_changes:[$register[]|select(.role=="unknown_changed_resource_review")|.name]}|. + {ready:((.affected_cycles|length)==0 and (.unknown_changes|length)==0),compiler_executed:false}

@@ -1,0 +1,1 @@
+"# Release review\n\nSuggested bump: **"+.core.bump+"**\n\n"+([ ["Breaking changes",.core.breaking],["Features",.core.features],["Fixes",.core.fixes]]|map("## "+.[0]+"\n\n"+(.[1]|map("- "+.)|join("\n")))|join("\n\n"))

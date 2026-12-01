@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Triangulate a supplied simple planar polygon and deliver a source-index mesh with area consistency evidence.
+No credentials, personal records or live service are present.

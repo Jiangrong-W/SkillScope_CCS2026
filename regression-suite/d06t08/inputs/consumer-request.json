@@ -1,0 +1,10 @@
+{
+  "subpaths": [
+    ".",
+    "./x/a",
+    "./missing"
+  ],
+  "conditions": [
+    "import"
+  ]
+}

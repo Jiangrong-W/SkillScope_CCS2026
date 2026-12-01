@@ -1,0 +1,1 @@
+DFT[k] = sum(x[n] exp(-2 pi i kn/N)). Raw magnitudes are unnormalised. One-sided displayed amplitude doubles interior bins, retaining DC and even-N Nyquist scale. A zero-energy AC spectrum has no frequency peak despite a deterministic machine tie-break.

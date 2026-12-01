@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review retained content between two text revisions and produce an explicit alignment witness.
+No credentials, personal records or live service are present.

@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review a feature launch against dependency and exclusion constraints and prepare a corrected enablement proposal.
+No credentials, personal records or live service are present.

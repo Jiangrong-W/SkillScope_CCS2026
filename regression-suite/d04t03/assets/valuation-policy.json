@@ -1,0 +1,5 @@
+{
+  "method": "FIFO",
+  "currency": "USD",
+  "shortage_action": "hold_before_posting"
+}

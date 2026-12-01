@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Clip observed coverage to a requested service horizon, identify every uncovered interval and publish a gap calendar with a duration control.
+No credentials, personal records or live service are present.

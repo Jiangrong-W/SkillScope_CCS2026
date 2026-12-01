@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Check a zlib artifact against a size and digest contract, withholding decompressed delivery on corruption, limits or mismatch.
+No credentials, personal records or live service are present.

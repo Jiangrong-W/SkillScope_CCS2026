@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Plan deterministic object placement across the supplied shard inventory and deliver assignment and balance reports without moving any objects.
+No credentials, personal records or live service are present.

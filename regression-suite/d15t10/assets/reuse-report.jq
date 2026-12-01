@@ -1,0 +1,1 @@
+"# Artifact reuse review\n\nReused bytes: \(.reused_bytes)\n\nOperations: \(.operations|length)\n\nCopy offsets and lengths are bytes. Review literal text and the operation order before a separately authorized patch application."

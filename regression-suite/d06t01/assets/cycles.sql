@@ -1,0 +1,1 @@
+WITH RECURSIVE reach(origin,name) AS (SELECT target,prerequisite FROM dependency UNION SELECT r.origin,d.prerequisite FROM reach r JOIN dependency d ON d.target=r.name) SELECT json_group_array(origin) FROM (SELECT DISTINCT origin FROM reach WHERE origin=name ORDER BY origin);

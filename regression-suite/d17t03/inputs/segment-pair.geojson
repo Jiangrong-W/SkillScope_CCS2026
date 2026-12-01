@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[0, 0], [2, 2]]}, "properties": {"name": "segment_a", "coordinate_space": "local-planar"}}, {"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[0, 2], [2, 0]]}, "properties": {"name": "segment_b", "coordinate_space": "local-planar"}}]}

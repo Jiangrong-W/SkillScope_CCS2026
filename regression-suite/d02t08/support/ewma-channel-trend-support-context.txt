@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Track an ordered channel with a first-reading EWMA state, disclose innovations and distinguish frozen and passthrough smoothing settings.
+No credentials, personal records or live service are present.

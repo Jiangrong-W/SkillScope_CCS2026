@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Reconstruct a distributed event log with Lamport timestamps, preserving send/receive links and documenting the limits of the inferred ordering.
+No credentials, personal records or live service are present.

@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Normalize finite candidate logits without exponential overflow and deliver candidate probabilities with a numeric stability audit.
+No credentials, personal records or live service are present.

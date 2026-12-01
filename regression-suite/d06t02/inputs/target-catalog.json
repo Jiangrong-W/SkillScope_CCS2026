@@ -1,0 +1,20 @@
+{
+  "targets": [
+    {
+      "name": "app",
+      "kind": "build"
+    },
+    {
+      "name": "lib",
+      "kind": "build"
+    },
+    {
+      "name": "src",
+      "kind": "source"
+    },
+    {
+      "name": "util",
+      "kind": "build"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Prepare a minimum-crate packing proposal with item provenance, capacity slack and an oversized-item hold ledger.
+No credentials, personal records or live service are present.

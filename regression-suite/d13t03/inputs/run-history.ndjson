@@ -1,0 +1,7 @@
+{"run": 0, "test": "a", "status": "pass"}
+{"run": 0, "test": "b", "status": "fail"}
+{"run": 1, "test": "a", "status": "skip"}
+{"run": 1, "test": "b", "status": "fail"}
+{"run": 2, "test": "a", "status": "fail"}
+{"run": 2, "test": "b", "status": "fail"}
+{"run": 3, "test": "a", "status": "pass"}

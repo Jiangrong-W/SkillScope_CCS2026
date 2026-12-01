@@ -1,0 +1,13 @@
+{
+  "strategy": "ordered-null-delete-arrays-replace",
+  "layers": [
+    {
+      "name": "base",
+      "path": "inputs/layers/00-base.json"
+    },
+    {
+      "name": "override-1",
+      "path": "inputs/layers/01-override-1.json"
+    }
+  ]
+}

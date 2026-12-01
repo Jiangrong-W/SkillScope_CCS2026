@@ -1,0 +1,1 @@
+<testsuite><testcase name="a" time="0.1"/><testcase name="b" time="0.2"><failure/></testcase><testcase name="c"><skipped/></testcase></testsuite>

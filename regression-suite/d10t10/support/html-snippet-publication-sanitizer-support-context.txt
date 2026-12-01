@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Prepare a local HTML snippet publication copy with a bounded tag and link allowlist.
+No credentials, personal records or live service are present.

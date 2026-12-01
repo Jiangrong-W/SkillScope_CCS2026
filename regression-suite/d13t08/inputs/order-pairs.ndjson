@@ -1,0 +1,2 @@
+{"forward": {"a": "pass", "b": "pass"}, "reverse": {"a": "fail", "b": "pass"}}
+{"forward": {"a": "pass"}, "reverse": {"a": "pass", "c": "fail"}}

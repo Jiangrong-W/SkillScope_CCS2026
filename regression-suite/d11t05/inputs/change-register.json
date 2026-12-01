@@ -1,0 +1,17 @@
+[
+  {
+    "op": "rename",
+    "path": "a",
+    "destination": "b"
+  },
+  {
+    "op": "modify",
+    "path": "b",
+    "content": "B"
+  },
+  {
+    "op": "add",
+    "path": "c",
+    "content": "C"
+  }
+]

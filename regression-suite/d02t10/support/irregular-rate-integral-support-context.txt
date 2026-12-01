@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Integrate an irregularly sampled signed rate curve, preserve interval-level area contributions and deliver a cumulative quantity trace.
+No credentials, personal records or live service are present.

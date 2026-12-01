@@ -1,0 +1,1 @@
+Local/send events increment the process clock. Receive takes max(local, sent-message timestamp)+1. Causal precedence implies increasing timestamps; the converse is false. A total ordering needs a separately declared tie-break rule.

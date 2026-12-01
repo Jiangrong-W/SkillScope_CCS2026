@@ -1,0 +1,5 @@
+{
+  "capacity": 10,
+  "refill_rate": 1,
+  "initial_tokens": 5
+}

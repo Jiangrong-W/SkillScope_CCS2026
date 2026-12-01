@@ -1,0 +1,27 @@
+{
+  "database": {
+    "x": 0
+  },
+  "log": [
+    {
+      "transaction": "a",
+      "op": "set",
+      "key": "x",
+      "value": 1
+    },
+    {
+      "transaction": "b",
+      "op": "set",
+      "key": "x",
+      "value": 2
+    },
+    {
+      "transaction": "b",
+      "op": "commit"
+    },
+    {
+      "transaction": "a",
+      "op": "commit"
+    }
+  ]
+}

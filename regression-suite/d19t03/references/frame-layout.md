@@ -1,0 +1,1 @@
+Each frame is uint16 big-endian byte length followed by exactly that many payload bytes. Offsets include headers. A zero-length frame consumes two bytes. An incomplete tail must be preserved, not discarded.

@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Prepare a capped service-budget allocation with marginal-utility and unused-budget checks for the supplied service queues.
+No credentials, personal records or live service are present.

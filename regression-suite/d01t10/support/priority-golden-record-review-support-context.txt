@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Coalesce priority-ordered entity exports field by field, retain zero/false values and deliver field ownership and conflicting-source workpapers.
+No credentials, personal records or live service are present.

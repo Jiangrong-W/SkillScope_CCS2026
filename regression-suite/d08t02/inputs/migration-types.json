@@ -1,0 +1,5 @@
+{
+  "age": "int",
+  "active": "bool",
+  "score": "float"
+}

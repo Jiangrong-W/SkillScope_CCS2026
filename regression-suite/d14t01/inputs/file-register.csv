@@ -1,0 +1,4 @@
+logical_path,source_path
+a.txt,file-0000.dat
+b.txt,file-0001.dat
+dir/a.txt,file-0002.dat

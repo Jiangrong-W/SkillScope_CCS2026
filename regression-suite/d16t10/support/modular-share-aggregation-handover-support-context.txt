@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Recombine supplied equal-dimension modular share vectors and deliver an aggregate with a shape-consistency handover.
+No credentials, personal records or live service are present.

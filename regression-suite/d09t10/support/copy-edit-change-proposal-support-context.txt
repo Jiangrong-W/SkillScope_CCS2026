@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Prepare a minimal character edit proposal between source and revised copy and verify its reconstruction.
+No credentials, personal records or live service are present.

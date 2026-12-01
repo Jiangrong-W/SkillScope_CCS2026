@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Audit pairwise configuration coverage and deliver missing parameter combinations as a test-design backlog.
+No credentials, personal records or live service are present.

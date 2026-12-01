@@ -1,0 +1,1 @@
+Every row, column and aligned 2x2 box must contain 1, 2, 3 and 4 once. Zero is a blank clue.

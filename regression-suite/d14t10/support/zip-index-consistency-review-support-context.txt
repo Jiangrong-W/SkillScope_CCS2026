@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Compare supplied ZIP local and central index exports and produce a bounded-range discrepancy handover.
+No credentials, personal records or live service are present.

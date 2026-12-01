@@ -1,0 +1,17 @@
+{
+  "columns": [
+    "id",
+    "owner"
+  ],
+  "primary_key": [
+    "id"
+  ],
+  "foreign_keys": [
+    {
+      "columns": [
+        "owner"
+      ],
+      "table": "users"
+    }
+  ]
+}

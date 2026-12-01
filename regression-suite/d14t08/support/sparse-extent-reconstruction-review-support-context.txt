@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Validate a sparse extent delivery and reconstruct its byte image only when all ranges are nonoverlapping and in bounds.
+No credentials, personal records or live service are present.

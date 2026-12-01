@@ -1,0 +1,2 @@
+# Bag accounting
+An occurrence is identified by export row number, even when its document is duplicated. Pair occurrences per canonical document in ingestion order. When withdrawals exceed receipts, keep the excess withdrawal in an exception workpaper. Canonical JSON is the interchange identity convention; JSON field ordering must already be normalized by the export producer. Numeric JSON literals are compared by that canonical serialization, not by implicit SQL numeric coercion.

@@ -1,0 +1,5 @@
+{
+  "tie_break": "lexical",
+  "declared_source_leaves": true,
+  "duplicate_edges": "normalize_and_report"
+}

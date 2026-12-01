@@ -1,0 +1,1 @@
+"# Planar point-location review\n\nInside: \([.classifications[]|select(.=="inside")]|length); boundary: \([.classifications[]|select(.=="boundary")]|length); outside: \([.classifications[]|select(.=="outside")]|length).\n\nReview boundary points separately. Single-ring planar geometry does not establish accessibility or geographic containment."

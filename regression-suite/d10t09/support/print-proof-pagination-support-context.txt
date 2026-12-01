@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Prepare a fixed-width print proof with separate pages and a page manifest.
+No credentials, personal records or live service are present.

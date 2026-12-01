@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Stage a reversible numeric-format transformation and produce an explicit roundtrip review for identifier migration testing.
+No credentials, personal records or live service are present.

@@ -1,0 +1,1 @@
+Full convolution assumes zero values beyond the capture. Symmetric taps imply delay (tap_count-1)/2, which may be fractional. This observation does not authorize changing timestamps or resampling another signal.

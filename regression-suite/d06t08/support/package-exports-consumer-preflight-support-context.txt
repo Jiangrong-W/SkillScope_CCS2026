@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Review package consumer subpaths under explicit export conditions and deliver a compatibility gate.
+No credentials, personal records or live service are present.

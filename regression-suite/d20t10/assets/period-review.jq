@@ -1,0 +1,2 @@
+"# Period-candidate review\n"+.review+"\nCandidate lag: "+(.answer.lag|tostring)+" samples; frequency: "+(.answer.frequency|tostring)+" Hz.\nMean removed: "+(.mean|tostring)+".\n"+
+"Correlations use total centered energy rather than lag-dependent renormalisation. Finite-record overlap therefore falls with lag. A local maximum does not establish the fundamental frequency without harmonic and capture-length review.\n"

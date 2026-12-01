@@ -1,0 +1,33 @@
+{
+  "roles": {
+    "reader": {
+      "allow": [
+        "read"
+      ]
+    },
+    "writer": {
+      "inherit": [
+        "reader"
+      ],
+      "allow": [
+        "write"
+      ]
+    },
+    "locked": {
+      "inherit": [
+        "writer"
+      ],
+      "deny": [
+        "write"
+      ]
+    }
+  },
+  "users": {
+    "a": [
+      "writer"
+    ],
+    "b": [
+      "locked"
+    ]
+  }
+}

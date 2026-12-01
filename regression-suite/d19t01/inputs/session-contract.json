@@ -1,0 +1,15 @@
+{
+  "initial_state": "idle",
+  "transitions": {
+    "idle": {
+      "open": "ready"
+    },
+    "ready": {
+      "send": "ready",
+      "close": "idle"
+    }
+  },
+  "accepting_states": [
+    "ready"
+  ]
+}

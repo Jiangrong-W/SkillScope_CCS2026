@@ -1,0 +1,35 @@
+{
+  "policy": {
+    "all": [
+      {
+        "eq": [
+          "role",
+          "admin"
+        ]
+      },
+      {
+        "in": [
+          "region",
+          [
+            "eu",
+            "us"
+          ]
+        ]
+      }
+    ]
+  },
+  "contexts": [
+    {
+      "role": "admin",
+      "region": "eu"
+    },
+    {
+      "role": "user",
+      "region": "eu"
+    },
+    {
+      "role": "admin",
+      "region": "ap"
+    }
+  ]
+}

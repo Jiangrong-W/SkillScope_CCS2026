@@ -1,0 +1,3 @@
+TEST DATA ONLY
+Inspect line evidence in a binary edge map across the supplied angle grid and deliver the accumulator, peak overlay and ambiguity review.
+No credentials, personal records or live service are present.
